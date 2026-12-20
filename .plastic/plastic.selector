@@ -1,0 +1,3 @@
+repository "Kingdom Cards/Kingdom Cards@9071164981756@cloud"
+  path "/"
+    smartbranch "/main"

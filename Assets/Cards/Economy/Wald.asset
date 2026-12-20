@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7cdef7e246ae85a45b364251a471f407, type: 3}
+  m_Name: Wald
+  m_EditorClassIdentifier: Assembly-CSharp::EconomyCards
+  CardId: eco_wald
+  CardName: Wald
+  Description: "Wow hier liegt ja \xFCberall Holz rum!"
+  ShopCurrency: 0
+  ShopCost: 2
+  MaxNumberOfCard: 4
+  BuildingMaxHealth: 100
+  BuildCosts:
+  - resourceType: 0
+    amount: 1
+  - resourceType: 1
+    amount: 1
+  RequiresPreUpgrade: 0
+  RequiredPreUpgradeCardId: 
+  TwoDimensionalPicture: {fileID: 21300000, guid: eeaefc662cedfa742905b5e6d45eb9eb, type: 3}
+  ThreeDimensionalForm: {fileID: 919132149155446097, guid: b18b17f76262d0b4e80441174474c4b4, type: 3}
+  IsMainBuilding: 0
+  ProduceEveryXTurns: 1
+  InputPerTurn: []
+  OutputPerTurn:
+  - resourceType: 2
+    amount: 1
+  PreUpgradeOverrides: []

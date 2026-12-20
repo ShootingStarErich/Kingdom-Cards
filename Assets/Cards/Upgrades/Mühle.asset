@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d0d710432ae04469be4366e5980efe, type: 3}
+  m_Name: "M\xFChle"
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCards
+  CardId: "upg_m\xFChle"
+  CardName: "M\xFChle"
+  Description: Als der Lehrling hier ankam roch es nur verbrannt, doch jetzt riecht
+    es nach leckerem frischen Brot
+  ShopCurrency: 1
+  ShopCost: 5
+  MaxNumberOfCard: 4
+  BuildingMaxHealth: 100
+  BuildCosts:
+  - resourceType: 2
+    amount: 3
+  - resourceType: 4
+    amount: 1
+  RequiresPreUpgrade: 0
+  RequiredPreUpgradeCardId: 
+  TwoDimensionalPicture: {fileID: 21300000, guid: 531cbd3e0dfaaae4fa35780ee83b0bf0, type: 3}
+  ThreeDimensionalForm: {fileID: 919132149155446097, guid: 85fcc4d1151be6a419278d228d151826, type: 3}
+  TargetBuildingCardId: eco_weizenfeld
+  BonusBuildingHealth: 0
+  Upgraded3DModel: {fileID: 919132149155446097, guid: 85fcc4d1151be6a419278d228d151826, type: 3}
+  ProductionMultiplier: 1
+  OverrideEconomyProduction: 0
+  NewInputPerTurn: []
+  NewOutputPerTurn:
+  - resourceType: 1
+    amount: 2
+  AdditionalTrainableUnits: []
+  BonusWaveDetectionRange: 0
+  BonusCombatAttackPercent: 0
+  UnlockedCombatAbilityId: 
